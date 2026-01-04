@@ -1,0 +1,7 @@
+{
+  "name": "VendaSync AI - Conversational Sales OS",
+  "description": "A high-performance SaaS for entrepreneurs to architect sales scripts, handle objections in real-time, and monitor profit margins using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
